@@ -2511,7 +2511,7 @@
                 ]
             }
         },
-        "cockpitModel": false,
+        "cockpitModel": true,
         "shadowBox": [
             38,
             38
